@@ -4,7 +4,7 @@ A personal collection of agent skills, organized into sets by the work they help
 
 | Set | Use it for |
 | --- | --- |
-| [Writing](sets/writing.md) | Getting rule-backed feedback on a draft |
+| [Writing](sets/writing.md) | Writing clear answers and drafts, giving feedback, and revising prose |
 
 ## Add a set
 

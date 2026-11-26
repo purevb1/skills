@@ -2,15 +2,15 @@
 
 ## Purpose
 
-Get focused feedback on a draft. See what to change, why it matters, and which rule from Strunk and White supports the suggestion.
+Write clear answers, explanations, and drafts. Get feedback on existing prose or ask for a revision that preserves the writer’s meaning, facts, and voice.
 
 ## Skills
 
 | Skill | When to use it |
 | --- | --- |
-| [Critique Writing](../skills/elements-edit/SKILL.md) | Review a draft and propose the changes that would help its reader most. |
+| [Write and Edit](../skills/elements-edit/SKILL.md) | Write a new answer, critique a draft, or revise existing prose. |
 
-Call the skill explicitly in Codex. Try `$elements-edit Critique this paragraph. Give me the two most useful changes and cite the relevant rules.`
+Call the skill explicitly in Codex. Try `$elements-edit Tighten this paragraph and keep the dates and qualifications.`
 
 ## Install
 
