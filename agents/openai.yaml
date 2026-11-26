@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edit Writing"
+  short_description: "Review a draft or return a scoped revision"
+  default_prompt: "Use $elements-edit to review this draft and explain the most useful change."
