@@ -1,4 +1,6 @@
 interface:
-  display_name: "Write and Edit"
-  short_description: "Write clear answers, give feedback, and revise drafts"
-  default_prompt: "Use $elements-edit to answer my question clearly and keep the details I need."
+  display_name: "Critique Writing"
+  short_description: "Critique a draft with rule-backed suggestions"
+  default_prompt: "Use $elements-edit to critique this draft and explain the most useful change."
+policy:
+  allow_implicit_invocation: false

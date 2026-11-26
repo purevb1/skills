@@ -1,8 +1,6 @@
 # Writing defaults
 
-For every task that calls for English prose, read and use the installed `$elements-edit` skill before drafting. Apply it to answers, explanations, research summaries, drafts, and revisions. Check the text against the skill before sending it.
-
-Apply Strunk and White’s *The Elements of Style*, fourth edition, quietly.
+Apply Strunk and White’s *The Elements of Style*, fourth edition, quietly to English prose.
 
 - Choose the order your reader needs. In a practical answer, put the answer or next action up front. Give each paragraph one job.
 - Use concrete nouns and precise verbs. Keep related words together and parallel ideas in parallel form.
