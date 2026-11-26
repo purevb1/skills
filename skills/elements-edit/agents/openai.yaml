@@ -1,4 +1,4 @@
 interface:
-  display_name: "Edit Writing"
-  short_description: "Review a draft or return a scoped revision"
-  default_prompt: "Use $elements-edit to review this draft and explain the most useful change."
+  display_name: "Write and Edit"
+  short_description: "Write clear answers, give feedback, and revise drafts"
+  default_prompt: "Use $elements-edit to answer my question clearly and keep the details I need."

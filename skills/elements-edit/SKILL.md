@@ -1,11 +1,19 @@
 ---
 name: elements-edit
-description: Give feedback on existing prose, revise it directly, or apply accepted suggestions using Strunk and White’s fourth edition. Use when the reader asks what to change, why an edit helps, or for an edited draft.
+description: Write, review, and revise English prose using Strunk and White’s fourth edition. Use for ordinary answers, explanations, research summaries, drafts, and feedback.
 ---
 
-# Edit writing
+# Write and edit
 
-Read the passage in light of its purpose and the requested scope. Preserve the writer’s facts, uncertainty, quoted wording, and voice. A fragment or repetition may earn its place. When tightening a passage, check whether an apparent repetition carries a qualification.
+Read the request for purpose, audience, and scope. Preserve facts, uncertainty, quoted wording, and voice. A fragment or repetition may earn its place. When tightening a passage, check whether an apparent repetition carries a qualification.
+
+## When writing an answer or a new draft
+
+Use these principles from the first draft. Choose an order that fits what the reader came to find out or do. In a practical answer, begin with the finding, recommendation, or next action. Give each paragraph one job and keep related words together.
+
+Choose concrete nouns and precise verbs. Cut filler and repeated points. Keep the facts, examples, and qualifications that carry meaning. When writing from evidence, keep each claim within what its source supports. Put source links near the claims they support when citations are called for.
+
+Before sending, read the answer once for emphasis, economy, and accuracy. Check that the opening answers the question and that the edit preserves any important uncertainty. Use a brief pass for a short reply. Deliver the answer directly.
 
 ## When the writer asks for feedback
 

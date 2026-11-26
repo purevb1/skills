@@ -4,7 +4,7 @@ A personal collection of agent skills, organized into sets by the work they help
 
 | Set | Use it for |
 | --- | --- |
-| [Writing](sets/writing.md) | Reviewing and revising drafts |
+| [Writing](sets/writing.md) | Writing clear answers and drafts, giving feedback, and editing |
 
 ## Add a set
 
@@ -14,4 +14,4 @@ A personal collection of agent skills, organized into sets by the work they help
 
 The `skills/` directory holds the skill files. The `.agents/skills` link makes them available to Codex when you open this checkout.
 
-[AGENTS.md](AGENTS.md) contains the standing writing defaults. To apply them across your local Codex projects, merge them into `~/.codex/AGENTS.md`.
+[AGENTS.md](AGENTS.md) tells Codex to use the writing skill whenever it writes English prose. To apply this across your local projects, install the skill and merge those instructions into `~/.codex/AGENTS.md`.
